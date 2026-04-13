@@ -1,5 +1,5 @@
 import { Request, Response, NextFunction } from "express";
-import { Student } from "../models/user.models";
+import { Student } from "../models/student.models";
 import { ApiError } from "../utils/ApiError";
 
 async function addStudent(req: Request, res: Response, next: NextFunction) {
