@@ -29,6 +29,7 @@ export const errorMiddleware: ErrorRequestHandler = async (
     err = new ApiError(message, 400);
   }
 
+  console.log("server error:", err);
   res.status(err.statusCode).json({
     success: false,
     message: err.message || "Internal Server Error",
