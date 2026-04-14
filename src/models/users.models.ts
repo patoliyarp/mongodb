@@ -13,7 +13,6 @@ const usersSchema = new mongoose.Schema(
       type: String,
       required: [true, "Email required"],
       lowercase: true,
-      unique: true,
       match: [/.+@.+\..+/, "Invalid email"],
     },
     borrowedBook: [
